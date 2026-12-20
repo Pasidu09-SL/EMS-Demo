@@ -9,7 +9,3 @@ out/
 *.log
 playwright-report/
 test-results/
-node_modules
-node_modules
-node_modules
-node_modules
