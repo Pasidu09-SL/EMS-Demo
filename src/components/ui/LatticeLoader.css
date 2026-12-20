@@ -1,0 +1,15 @@
+.lattice-loader {
+  display: inline-block;
+  vertical-align: middle;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lattice-loader img {
+    animation: crest-pulse 1s ease-in-out infinite alternate;
+  }
+  @keyframes crest-pulse {
+    from {
+      opacity: 0.5;
+      transform: scale(0.85);
+    }
+  }
+}
